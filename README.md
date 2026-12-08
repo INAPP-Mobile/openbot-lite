@@ -2,6 +2,10 @@
 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/openbot-lite-1)
 
+![OpenBot coworker UI](assets/screenshot.png)
+
+*Screenshot from the upstream OpenBot project.*
+
 **OpenBot Lite** — [OpenBot](https://github.com/CopilotKit/OpenBot) by CopilotKit — is an open-source AI-coworker runtime that speaks the [AG-UI protocol](https://github.com/agent-protocol): persistent coworker bots with a policy gateway, a credential vault, and an append-only audit log — with any agent harness (built-in bots, or external LangGraph / Mastra / CrewAI agents over AG-UI).
 
 This Lite template ships the whole runtime in **one container** (the official `ghcr.io/copilotkit/openbot:v0.0.15` image): AG-UI server + web UI + up to 3 built-in bots + an embedded Chromium "computer" for browser-using bots + **embedded Postgres 16 (pgvector)** for the audit trail and policy store — no companion database service required, and every bot's state survives redeploys on a persistent volume.
